@@ -1,10 +1,12 @@
 
 
 import { Component, OnInit } from '@angular/core';
+import GifList from "../../components/items/gif-list/gif-list";
+
 
 @Component({
   selector: 'selector-name',
-  imports: [],
+  imports: [GifList],
   templateUrl: './trending.html'
 })
 

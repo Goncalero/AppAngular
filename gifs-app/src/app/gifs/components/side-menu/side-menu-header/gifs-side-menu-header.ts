@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { environment } from '@enviroments/environment';
 
 
 @Component({
@@ -7,4 +8,8 @@ import { Component } from '@angular/core';
   templateUrl: './gifs-side-menu-header.html',
 
 })
-export default class GifsSideMenuHeader {}
+export default class GifsSideMenuHeader {
+
+  envs = environment
+
+}
