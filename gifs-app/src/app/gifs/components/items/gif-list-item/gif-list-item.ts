@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
+
 
 
 
@@ -7,4 +8,8 @@ import { Component } from '@angular/core';
   imports: [],
   templateUrl: './gif-list-item.html',
 })
-export default class GifListItem {}
+export default class GifListItem {
+  //SE CREA UN INPUT PARA LLEVARME LAS IMAGENES A OTRO ARCHIVO PADRE
+  imageUrl = input.required<string>();
+
+}
